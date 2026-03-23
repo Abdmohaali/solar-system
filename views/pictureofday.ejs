@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <%- include('partials/header.ejs') %>
+</head>
+
+
+<body>
+    <h1 class="bg-dark text-white p-3">The Solar System</h1>
+
+    <nav><%- include('partials/navbar.ejs') %></nav>
+    <div class="container-fluid m-1">
+        <div class="card p-4">
+
+        <h2>NASA Picture Of The Day</h2>
+
+        <img src="<%= image.url %>">
+
+        </div>
+
+    </div>
+
+</body>
+
+<footer><%- include('partials/footer.ejs') %></footer>
+
+</html>
